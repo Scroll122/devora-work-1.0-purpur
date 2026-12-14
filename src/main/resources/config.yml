@@ -1,0 +1,45 @@
+currency: "$"
+start-balance: 1000.0
+first-join-bonus: 500.0
+
+messages:
+  join: "&8[&a+&8] &f%player% &7зашёл на сервер"
+  quit: "&8[&c-&8] &f%player% &7вышел с сервера"
+  welcome: "&6&lДобро пожаловать, &e%player%&6&l!\n&7Онлайн: &f%online%\n&7Баланс: &a%balance% %currency%"
+  title: "&6&lDeVoraSMP"
+  subtitle: "&7Приятной игры!"
+
+tab:
+  header: "&6&lDeVoraSMP\n&7Онлайн: &f%online%"
+  footer: "&7Баланс: &a%balance% %currency%"
+
+scoreboard:
+  title: "&6&lDeVoraSMP"
+  lines:
+    - "&7Игрок: &f%player%"
+    - "&7Баланс: &a%balance% %currency%"
+    - "&7Онлайн: &f%online%"
+    - " "
+    - "&e/shop &7- магазин"
+    - "&e/ah &7- аукцион"
+    - "&e/sell &7- продать"
+
+shop:
+  DIAMOND: 50.0
+  IRON_INGOT: 5.0
+  GOLD_INGOT: 8.0
+  EMERALD: 30.0
+  COBBLESTONE: 0.5
+  OAK_LOG: 1.0
+  BREAD: 1.5
+  APPLE: 2.0
+
+sell:
+  DIAMOND: 25.0
+  IRON_INGOT: 2.5
+  GOLD_INGOT: 4.0
+  EMERALD: 15.0
+  COBBLESTONE: 0.1
+  OAK_LOG: 0.4
+  BREAD: 0.5
+  APPLE: 0.8
