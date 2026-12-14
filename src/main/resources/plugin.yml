@@ -1,0 +1,31 @@
+name: DeVoraSMP
+version: 1.0.0
+main: com.devora.smp.DeVoraSMP
+api-version: '1.21'
+author: DeVora
+description: Essentials for DeVoraSMP
+commands:
+  bal:
+    description: Баланс
+  shop:
+    description: Магазин
+  ah:
+    description: Аукцион
+  sell:
+    description: Продать предметы
+  tpa:
+    description: Телепорт к игроку
+    usage: /tpa <игрок>
+  tpaccept:
+    description: Принять телепорт
+  tpdeny:
+    description: Отклонить телепорт
+  sethome:
+    description: Установить дом
+    usage: /sethome [название]
+  home:
+    description: Телепорт домой
+    usage: /home [название]
+  delhome:
+    description: Удалить дом
+    usage: /delhome [название]
